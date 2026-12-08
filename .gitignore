@@ -1,0 +1,8 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Node
+node_modules/
+dist/
